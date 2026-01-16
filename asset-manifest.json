@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/shaikh-arfat/react-day-5.git/static/css/main.0ade24df.css",
-    "main.js": "/shaikh-arfat/react-day-5.git/static/js/main.ddf35686.js",
-    "static/js/453.f07a3b20.chunk.js": "/shaikh-arfat/react-day-5.git/static/js/453.f07a3b20.chunk.js",
-    "index.html": "/shaikh-arfat/react-day-5.git/index.html",
-    "main.0ade24df.css.map": "/shaikh-arfat/react-day-5.git/static/css/main.0ade24df.css.map",
-    "main.ddf35686.js.map": "/shaikh-arfat/react-day-5.git/static/js/main.ddf35686.js.map",
-    "453.f07a3b20.chunk.js.map": "/shaikh-arfat/react-day-5.git/static/js/453.f07a3b20.chunk.js.map"
+    "main.css": "/react-day-5/static/css/main.0ade24df.css",
+    "main.js": "/react-day-5/static/js/main.73594e63.js",
+    "static/js/453.f07a3b20.chunk.js": "/react-day-5/static/js/453.f07a3b20.chunk.js",
+    "index.html": "/react-day-5/index.html",
+    "main.0ade24df.css.map": "/react-day-5/static/css/main.0ade24df.css.map",
+    "main.73594e63.js.map": "/react-day-5/static/js/main.73594e63.js.map",
+    "453.f07a3b20.chunk.js.map": "/react-day-5/static/js/453.f07a3b20.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.0ade24df.css",
-    "static/js/main.ddf35686.js"
+    "static/js/main.73594e63.js"
   ]
 }
